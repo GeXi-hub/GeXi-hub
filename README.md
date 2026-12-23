@@ -8,6 +8,8 @@ Research on the existence, construction and verification of quantum combinatoria
 
 ## Research websites
 
+**[Unified research portal ↗](https://gexi-hub.github.io/)** — the central entry point for the research atlases, repositories, selected theorems and versioned archives.
+
 - [AME Existence Atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/) — constructions and existence thresholds.
 - [QMOA Research Atlas](https://gexi-hub.github.io/QMOA-existence/) — our public existence results and proof links.
 - [QMOA Existence Survey](https://gexi-hub.github.io/QMOA-existence-survey/) — literature, archived research, evidence review and community contributions.
