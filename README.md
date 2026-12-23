@@ -6,6 +6,12 @@ Research on the existence, construction and verification of quantum combinatoria
 [![AME Atlas](https://img.shields.io/badge/AME-Interactive_Atlas-176D78)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
 [![QMOA Atlas](https://img.shields.io/badge/QMOA-Interactive_Atlas-176D78)](https://gexi-hub.github.io/QMOA-existence/)
 
+## Research websites
+
+- [AME Existence Atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/) — constructions and existence thresholds.
+- [QMOA Research Atlas](https://gexi-hub.github.io/QMOA-existence/) — our public existence results and proof links.
+- [QMOA Existence Survey](https://gexi-hub.github.io/QMOA-existence-survey/) — literature, archived research, evidence review and community contributions.
+
 ## Research areas
 
 - **Quantum orthogonal arrays:** existence, constructions and row properties of QOAs and heterogeneous QMOAs.
@@ -18,7 +24,7 @@ Research on the existence, construction and verification of quantum combinatoria
 |:--|:--|:--|
 | [AME Constructions and Bounds](https://github.com/GeXi-hub/ame-constructions-and-bounds-public) | [Interactive atlas](https://gexi-hub.github.io/ame-constructions-and-bounds-public/) · explicit constructions, existence thresholds and verification certificates | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25518758.svg)](https://doi.org/10.5281/zenodo.25518758) |
 | [QMOA Existence](https://github.com/GeXi-hub/QMOA-existence) | [Interactive atlas](https://gexi-hub.github.io/QMOA-existence/) · heterogeneous existence results, theorem statements, proofs and supporting data | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) |
-| [QMOA Existence Survey](https://github.com/GeXi-hub/QMOA-existence-survey) | Literature results, derived families, public research records, and source-linked catalogue | [CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.csv) · [JSON](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.json) |
+| [QMOA Existence Survey](https://github.com/GeXi-hub/QMOA-existence-survey) | [Interactive survey](https://gexi-hub.github.io/QMOA-existence-survey/) · Literature results, derived families, public research records, and source-linked catalogue | [CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.csv) · [JSON](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.json) |
 | [Quantum Combinatorial Results](https://github.com/GeXi-hub/quantum-combinatorial-results) | Selected results, detailed arguments and reproducible certificates across quantum information and combinatorics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552388.svg)](https://doi.org/10.5281/zenodo.25552388) |
 
 ## Research practice
