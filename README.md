@@ -1,6 +1,6 @@
 # gexi | Quantum Information & Combinatorial Mathematics
 
-Research on the existence, construction and verification of quantum combinatorial designs, heterogeneous multipartite uniform states, and quantum error-correcting codes.
+Research on the existence, construction and verification of quantum combinatorial designs, heterogeneous multipartite uniform states, quantum error-correcting codes, and Hadamard matrices.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--3316--5622-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3316-5622)
 [![AME Atlas](https://img.shields.io/badge/AME-Interactive_Atlas-176D78)](https://gexi-hub.github.io/ame-constructions-and-bounds-public/)
@@ -18,7 +18,8 @@ Research on the existence, construction and verification of quantum combinatoria
 
 - **Quantum orthogonal arrays:** existence, constructions and row properties of QOAs and heterogeneous QMOAs.
 - **Multipartite entanglement:** absolutely maximally entangled (AME) states, uniform states, quantum MDS codes and existence thresholds.
-- **Combinatorial mathematics:** orthogonal arrays, combinatorial configurations, difference families, coding theory and complex Hadamard matrices.
+- **Combinatorial mathematics:** orthogonal arrays, combinatorial configurations, difference families and coding theory.
+- **Hadamard matrices and mutually unbiased bases:** Butson and generalized Hadamard existence constructions; complex phase completion, rigidity and finite classifications.
 
 ## Open research repositories
 
@@ -28,6 +29,8 @@ Research on the existence, construction and verification of quantum combinatoria
 | [QMOA Existence](https://github.com/GeXi-hub/QMOA-existence) | [Interactive atlas](https://gexi-hub.github.io/QMOA-existence/) · heterogeneous existence results, theorem statements, proofs and supporting data | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) |
 | [QMOA Existence Survey](https://github.com/GeXi-hub/QMOA-existence-survey) | [Interactive survey](https://gexi-hub.github.io/QMOA-existence-survey/) · Literature results, derived families, public research records, and source-linked catalogue | [CSV](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.csv) · [JSON](https://github.com/GeXi-hub/QMOA-existence-survey/blob/main/catalog.json) |
 | [Quantum Combinatorial Results](https://github.com/GeXi-hub/quantum-combinatorial-results) | Selected results, detailed arguments and reproducible certificates across quantum information and combinatorics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552388.svg)](https://doi.org/10.5281/zenodo.25552388) |
+| [Butson and Generalized Hadamard Matrices](https://github.com/GeXi-hub/butson-hadamard-existence-survey) | Finite-field constructions, sufficient existence thresholds, indexed parameters, proof modules and verification certificates; literature coverage tracked separately | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599331.svg)](https://doi.org/10.5281/zenodo.25599331) |
+| [Complex Hadamard Matrices and MUBs](https://github.com/GeXi-hub/complex-hadamard-matrix-results) | Phase completion, rigidity and finite classification for specified models, with proofs and exact verification | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599387.svg)](https://doi.org/10.5281/zenodo.25599387) |
 
 ## Research practice
 
