@@ -14,6 +14,8 @@ Research on the existence, construction and verification of quantum combinatoria
 - [QMOA Research Atlas](https://gexi-hub.github.io/QMOA-existence/) — our public existence results and proof links.
 - [QMOA Existence Survey](https://gexi-hub.github.io/QMOA-existence-survey/) — literature, archived research, evidence review and community contributions.
 
+- [Hadamard Existence Atlas](https://gexi-hub.github.io/hadamard-existence-atlas/) — literature-backed BH/GH evidence, source-marked open cases and parameter search.
+
 ## Research areas
 
 - **Quantum orthogonal arrays:** existence, constructions and row properties of QOAs and heterogeneous QMOAs.
@@ -31,6 +33,7 @@ Research on the existence, construction and verification of quantum combinatoria
 | [Quantum Combinatorial Results](https://github.com/GeXi-hub/quantum-combinatorial-results) | Selected results, detailed arguments and reproducible certificates across quantum information and combinatorics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552388.svg)](https://doi.org/10.5281/zenodo.25552388) |
 | [Butson and Generalized Hadamard Matrices](https://github.com/GeXi-hub/butson-hadamard-existence-survey) | Finite-field constructions, sufficient existence thresholds, indexed parameters, proof modules and verification certificates; literature coverage tracked separately | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599331.svg)](https://doi.org/10.5281/zenodo.25599331) |
 | [Complex Hadamard Matrices and MUBs](https://github.com/GeXi-hub/complex-hadamard-matrix-results) | Phase completion, rigidity and finite classification for specified models, with proofs and exact verification | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599387.svg)](https://doi.org/10.5281/zenodo.25599387) |
+| [Hadamard Existence Atlas](https://github.com/GeXi-hub/hadamard-existence-atlas) | [Interactive atlas](https://gexi-hub.github.io/hadamard-existence-atlas/) · source-linked existence and nonexistence, open parameters and searchable catalogue | [CSV](https://github.com/GeXi-hub/hadamard-existence-atlas/blob/main/catalog.csv) · [JSON](https://github.com/GeXi-hub/hadamard-existence-atlas/blob/main/catalog.json) |
 
 ## Research practice
 
