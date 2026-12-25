@@ -1,4 +1,4 @@
-# gexi | Quantum Information & Combinatorial Mathematics
+# Xi Ge | Quantum Information & Combinatorial Mathematics
 
 Research on the existence, construction and verification of quantum combinatorial designs, heterogeneous multipartite uniform states, quantum error-correcting codes, and Hadamard matrices.
 
