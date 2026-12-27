@@ -49,4 +49,4 @@ Research on the existence, construction and verification of quantum combinatoria
 
 For a specific result, use the versioned DOI where available, or the immutable GitHub commit and result ID, and proof files in its corresponding research repository. The [ORCID profile](https://orcid.org/0009-0009-3316-5622) lists registered research outputs. Corrections and additional relevant references are welcome through each repository's issue tracker.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
