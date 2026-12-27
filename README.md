@@ -20,6 +20,7 @@ Research on the existence, construction and verification of quantum combinatoria
 
 - **Quantum orthogonal arrays:** existence, constructions and row properties of QOAs and heterogeneous QMOAs.
 - **Multipartite entanglement:** absolutely maximally entangled (AME) states, uniform states, quantum MDS codes and existence thresholds.
+- **Quantum block designs and subspaces:** equichordal tight fusion frames, constant Schmidt spectra, equientangled subspaces and sharp dimension constraints.
 - **Combinatorial mathematics:** orthogonal arrays, combinatorial configurations, difference families and coding theory.
 - **Hadamard matrices and mutually unbiased bases:** Butson and generalized Hadamard existence constructions; complex phase completion, rigidity and finite classifications.
 
@@ -34,6 +35,8 @@ Research on the existence, construction and verification of quantum combinatoria
 | [Butson and Generalized Hadamard Matrices](https://github.com/GeXi-hub/butson-hadamard-existence-survey) | Finite-field constructions, sufficient existence thresholds, indexed parameters, proof modules and verification certificates; literature coverage tracked separately | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599331.svg)](https://doi.org/10.5281/zenodo.25599331) |
 | [Complex Hadamard Matrices and MUBs](https://github.com/GeXi-hub/complex-hadamard-matrix-results) | Phase completion, rigidity and finite classification for specified models, with proofs and exact verification | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599387.svg)](https://doi.org/10.5281/zenodo.25599387) |
 | [Hadamard Existence Atlas](https://github.com/GeXi-hub/hadamard-existence-atlas) | [Interactive atlas](https://gexi-hub.github.io/hadamard-existence-atlas/) · source-linked existence and nonexistence, open parameters and searchable catalogue | [CSV](https://github.com/GeXi-hub/hadamard-existence-atlas/blob/main/catalog.csv) · [JSON](https://github.com/GeXi-hub/hadamard-existence-atlas/blob/main/catalog.json) |
+| [Quantum Block Design Results](https://github.com/GeXi-hub/quantum-block-design-results) | Equichordal tight fusion frames, finite and infinite existence results, reproducible certificates and scoped symmetry bounds | [Fixed research register](https://github.com/GeXi-hub/quantum-block-design-results/blob/141f7f4ab109e41d12356068d725eb6a779bcef0/results.csv) |
+| [Equal-Entanglement Quantum Subspaces](https://github.com/GeXi-hub/quantum-subspace-results) | Constant entropy, Schmidt spectrum, rigidity, bounds and exact constructions | [Fixed research register](https://github.com/GeXi-hub/quantum-subspace-results/blob/4215985aa7de97b536fea3c0f30356a497105302/results.csv) |
 
 ## Research practice
 
@@ -44,6 +47,6 @@ Research on the existence, construction and verification of quantum combinatoria
 
 ## Citation and feedback
 
-For a specific result, use the versioned DOI and proof files in its corresponding research repository. The [ORCID profile](https://orcid.org/0009-0009-3316-5622) lists registered research outputs. Corrections and additional relevant references are welcome through each repository's issue tracker.
+For a specific result, use the versioned DOI where available, or the immutable GitHub commit and result ID, and proof files in its corresponding research repository. The [ORCID profile](https://orcid.org/0009-0009-3316-5622) lists registered research outputs. Corrections and additional relevant references are welcome through each repository's issue tracker.
 
 ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation; it is not an author.
