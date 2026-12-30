@@ -8,6 +8,8 @@ Research on the existence, construction and verification of quantum combinatoria
 
 ## Research websites
 
+**[Unified research results index ↗](https://gexi-hub.github.io/results-index.html)** — 792 indexed evidence records, searchable by five research directions, mathematical status, scope, source and DOI. Includes open targets and archive-only proof locations; records do not equal independent original theorems.
+
 **[Unified research portal ↗](https://gexi-hub.github.io/)** — the central entry point for the research atlases, repositories, selected theorems and versioned archives.
 
 **[Research preprints ↗](https://gexi-hub.github.io/preprints/)** — the personal catalogue of released manuscripts, version histories and scholarly archive links.
@@ -19,6 +21,14 @@ Research on the existence, construction and verification of quantum combinatoria
 - [Hadamard Existence Atlas](https://gexi-hub.github.io/hadamard-existence-atlas/) — literature-backed BH/GH evidence, source-marked open cases and parameter search.
 
 - [Strongly Regular Graph Atlas](https://gexi-hub.github.io/strongly-regular-graph-results/) — the fixed 144-vertex switching class and downloadable representative data.
+
+## Representative results
+
+- [AME(15,24)](https://gexi-hub.github.io/results-index.html#record=AME-15-24) — Exact verification of all 6,435 balanced cuts.
+- [Characteristic-two general existence theorem](https://gexi-hub.github.io/results-index.html#record=AME-T9) — AME(N,q) for q=2ᵐ and 2≤N≤2q−2.
+- [BH(58,10)](https://gexi-hub.github.io/results-index.html#record=BH-012) — Explicit 58×58 ten-phase matrix and cyclotomic verifier.
+- [BSHM(144,66,6,−6)](https://gexi-hub.github.io/results-index.html#record=BSHM-009) — Complete order-144 witness with complementary balanced splits.
+- [436,572 graph classes](https://gexi-hub.github.io/results-index.html#record=SRG-144-FIXED) — Complete classification in one specified 144-vertex switching class.
 
 ## Selected recent research · 30 December 2026
 
@@ -37,6 +47,14 @@ Research on the existence, construction and verification of quantum combinatoria
 | [AME conditional ranks and moments](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/5e2888adcaf624d7e2e414d60f02dad6fff4f2ab/AME_EVEN_RANK_PROOF.md) | Necessary rank and moment bounds for hypothetical AME states, not general nonexistence claims. |
 
 [Additional six-dimensional spectrum witness](https://github.com/GeXi-hub/quantum-combinatorial-results/blob/5e2888adcaf624d7e2e414d60f02dad6fff4f2ab/QS_SIX_DIMENSIONAL_SPECTRUM.md). All statements retain their proof-model and literature qualifications.
+
+## Five research directions
+
+- [AME, uniform states & quantum codes](https://gexi-hub.github.io/results-index.html#topic=AME%2C%20uniform%20states%20%26%20quantum%20codes)
+- [QOA/QMOA & quantum combinatorial designs](https://gexi-hub.github.io/results-index.html#topic=QOA/QMOA%20%26%20quantum%20combinatorial%20designs)
+- [Hadamard, Butson & sequences](https://gexi-hub.github.io/results-index.html#topic=Hadamard%2C%20Butson%20%26%20sequences)
+- [Quantum block designs & subspaces](https://gexi-hub.github.io/results-index.html#topic=Quantum%20block%20designs%20%26%20subspaces)
+- [Strongly regular graphs & combinatorial configurations](https://gexi-hub.github.io/results-index.html#topic=Strongly%20regular%20graphs%20%26%20combinatorial%20configurations)
 
 ## Research areas
 
